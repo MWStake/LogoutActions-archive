@@ -1,0 +1,34 @@
+{
+	"name": "LogoutActions",
+	"version": "0.1",
+	"author": "[https://www.wikiskripta.eu/w/User:Josmart Josef Martiňák]",
+	"url": "https://bitbucket.org/wikiskripta/logoutactions",
+	"descriptionmsg": "decorations-desc",
+	"type": "Hooks",
+	"license-name": "MIT",
+	"status": "stable",
+	"requires": {
+		"MediaWiki": ">= 1.39.0"
+	},
+	"MessagesDirs": {
+		"Decorations": [
+			"i18n"
+		]
+	},
+	"AutoloadClasses": {
+		"LogoutActions": "LogoutActionsHooks.php"
+	},
+	"Hooks": {
+		"UserLogoutComplete": "LogoutActionsHooks::onUserLogoutComplete"
+	},
+	"config": {
+		"fireURL": {
+			"value": [
+				"https://???",
+				"https://!!!"
+			],
+			"description": "Array of URL's to run on user logout"
+		}
+	},
+	"manifest_version": 2
+}

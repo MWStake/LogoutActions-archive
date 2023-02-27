@@ -1,0 +1,9 @@
+{
+	"@metadata": {
+		"authors": [
+			"Josef Martiňák"
+		]
+	},
+	"decorations": "LogoutActions",
+	"decorations-desc": "Po odhlášení uživatele spustí definované akce."
+}

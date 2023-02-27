@@ -1,0 +1,9 @@
+{
+	"@metadata": {
+		"authors": [
+			"Josef Martiňák"
+		]
+	},
+	"decorations": "LogoutActions",
+	"decorations-desc": "Run actions defined in _extension.json_ on logout."
+}
